@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lima Fast Food | De Puente Piedra a Surco</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            scroll-behavior: smooth;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #e63946;
+            color: white;
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        /* Secciones */
+        section {
+            padding: 80px 20px;
+            max-width: 1100px;
+            margin: auto;
+            text-align: center;
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            margin-top: 40px;
+        }
+
+        /* Tabla de Precios */
+        .table-container {
+            overflow-x: auto;
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+
+        th, td {
+            padding: 15px;
+            border-bottom: 1px solid #ddd;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f1faee;
+            color: #e63946;
+        }
+
+        /* Grid para Ventas y Lugares */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 12px;
+            padding: 20px;
+            transition: 0.3s;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .btn-comprar {
+            display: inline-block;
+            background-color: #25d366; /* Color WhatsApp */
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .delivery-info {
+            margin-top: 40px;
+            padding: 25px;
+            border: 2px dashed #e63946;
+            border-radius: 15px;
+            background-color: #fff5f5;
+        }
+
+        footer {
+            background: #1d3557;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            nav a { margin: 0 5px; font-size: 0.75rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#precios">Precios</a>
+            <a href="#ventas">Ventas</a>
+            <a href="#lugares">Lugares</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero">
+        <h1 style="font-size: 3rem; margin-bottom: 10px;">LIMA FAST FOOD</h1>
+        <p style="font-size: 1.2rem;">¡El sabor que recorre todo Lima de punta a punta!</p>
+        <a href="#ventas" class="btn-comprar" style="background-color: #e63946;">Ver Promociones</a>
+    </section>
+
+    <section id="precios">
+        <h2>Nuestra Carta</h2>
+        <div class="table-container">
+            <table>
+                <tr>
+                    <th>Producto</th>
+                    <th>Descripción</th>
+                    <th>Precio</th>
+                </tr>
+                <tr>
+                    <td>Salchipapa Especial</td>
+                    <td>Frankfurt premium, papas amarillas y todas las cremas.</td>
+                    <td>S/ 15.00</td>
+                </tr>
+                <tr>
+                    <td>Hamburguesa Power</td>
+                    <td>Carne artesanal, queso edam, huevo y tocino.</td>
+                    <td>S/ 18.00</td>
+                </tr>
+                <tr>
+                    <td>Mostrito Criollo</td>
+                    <td>Arroz chaufa con 1/4 de pollo y papas fritas.</td>
+                    <td>S/ 22.00</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <section id="ventas" style="background-color: #f8f9fa;">
+        <h2>Combos más Vendidos</h2>
+        <div class="grid">
+            <div class="card">
+                <h3 style="color: #e63946;">Combo Cono Norte</h3>
+                <p>2 Salchipapas Especiales + Inka Kola 1.5L</p>
+                <p style="font-size: 1.5rem; font-weight: bold;">S/ 35.00</p>
+                <a href="https://wa.me/51999999999?text=Hola!%20Quiero%20el%20Combo%20Cono%20Norte" class="btn-comprar">Pedir por WhatsApp</a>
+            </div>
+            <div class="card">
+                <h3 style="color: #e63946;">Dúo Surco</h3>
+                <p>2 Hamburguesas Power + Papas Medias</p>
+                <p style="font-size: 1.5rem; font-weight: bold;">S/ 32.00</p>
+                <a href="https://wa.me/51999999999?text=Hola!%20Quiero%20el%20Duo%20Surco" class="btn-comprar">Pedir por WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="lugares">
+        <h2>Nuestras Sedes</h2>
+        <p>Encuéntranos desde el corazón del norte hasta el sur.</p>
+        <div class="grid">
+            <div class="card">
+                <h3>📍 Puente Piedra</h3>
+                <p>Av. Sáenz Peña (Frente a la Municipalidad)</p>
+                <p><small>Lun - Dom: 12pm a 11pm</small></p>
+            </div>
+            <div class="card">
+                <h3>📍 Los Olivos</h3>
+                <p>Av. Antúnez de Mayolo 456</p>
+                <p><small>Lun - Dom: 12pm a 12am</small></p>
+            </div>
+            <div class="card">
+                <h3>📍 Surco</h3>
+                <p>Av. Benavides (Cerca al Óvalo Higuereta)</p>
+                <p><small>Lun - Dom: 1pm a 11:30pm</small></p>
+            </div>
+        </div>
+
+        <div class="delivery-info">
+            <h3 style="color: #e63946; margin-top: 0;">🚀 Cobertura Total</h3>
+            <p>Realizamos envíos a todo Lima Norte, Centro y Sur. Si tu dirección está entre <strong>Puente Piedra y Surco</strong>, ¡nosotros te lo llevamos caliente y rápido!</p>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Lima Fast Food</strong><br>Calle Gastronomía 123, Lima - Perú</p>
+        <p style="font-size: 0.8rem; opacity: 0.7;">&copy; 2024 Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
